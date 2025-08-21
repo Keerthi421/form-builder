@@ -1,4 +1,4 @@
-# FormIQ Pro - Advanced Form Builder
+# Form Builder
 
 A premium, frontend-only form builder and testing playground built with modern web technologies. Create, customize, and export professional forms with drag-and-drop simplicity.
 
